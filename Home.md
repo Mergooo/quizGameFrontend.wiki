@@ -1,4 +1,4 @@
 Welcome to the quizGameFrontend wiki!
 
-Im folgenden das erarbeitete Datenmodell.
-![Datenmodell](file:///C:/Users/USER/OneDrive/Desktop/quizgame.drawio.html)
+
+![](https://github.com/Buu21/quizGameBackend/blob/main/wiki_images/quizgame.drawio.png)
